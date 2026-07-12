@@ -1,4 +1,4 @@
-public class Recursion{
+public class ntoone{
     public static void printDec(int n) {
         if  (n==1){
             System.out.print(1);
